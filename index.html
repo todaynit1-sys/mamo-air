@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>대기배출사업장 관리 직원교육 매뉴얼 | 수도권대기환경청</title>
+<style>
+:root{
+  --navy:#0d2440; --navy2:#143a63; --blue:#1c5fa8; --blue-l:#2f7dd1;
+  --sky:#e8f1fb; --sky2:#d3e6f9; --line:#d8e0ea; --line2:#e9eef5;
+  --ink:#17212e; --ink2:#3c4a5e; --mut:#65748a; --bg:#f4f7fb; --white:#fff;
+  --red:#b8342a; --red-bg:#fdecea; --orange:#b56a12; --orange-bg:#fdf3e3;
+  --pblue:#1a5698; --pblue-bg:#e7f0fb; --green:#1c8156; --green-bg:#e5f5ee;
+  --gold:#a9790a; --gold2:#c79a2b;
+  --shadow:0 2px 14px rgba(13,36,64,.08); --shadow-l:0 8px 30px rgba(13,36,64,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:rgba(28,95,168,.15)}
+
+/* ===== Header ===== */
+header.site{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,var(--blue));color:#fff;padding:26px 20px 22px;box-shadow:var(--shadow-l)}
+.hwrap{max-width:1180px;margin:0 auto}
+.brandrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.emblem{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#5aa9e6,#1c5fa8 70%);display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 3px 10px rgba(0,0,0,.3);flex:none}
+.brandtxt .agency{font-size:12.5px;letter-spacing:.06em;opacity:.92;font-weight:600}
+.brandtxt h1{font-size:23px;font-weight:800;letter-spacing:-.01em;margin-top:2px;line-height:1.28}
+.brandtxt h1 .sub{font-weight:500;opacity:.88;font-size:16px}
+.hmeta{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.hmeta span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);padding:5px 12px;border-radius:20px;font-size:12px;font-weight:600}
+
+/* ===== Tabs ===== */
+nav.tabs{position:sticky;top:0;z-index:40;background:var(--white);border-bottom:1px solid var(--line);box-shadow:0 2px 8px rgba(13,36,64,.05)}
+.tabwrap{max-width:1180px;margin:0 auto;display:flex;overflow-x:auto;scrollbar-width:thin;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.tabwrap::-webkit-scrollbar{height:5px}
+.tabwrap::-webkit-scrollbar-thumb{background:var(--sky2);border-radius:5px}
+.tabwrap button{flex:0 0 auto;border:none;background:none;padding:15px 17px;font-size:14px;font-weight:700;color:var(--mut);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;transition:.15s;font-family:inherit;scroll-snap-align:start}
+.tabwrap button .n{display:inline-flex;width:20px;height:20px;border-radius:50%;background:var(--line2);color:var(--ink2);font-size:11px;align-items:center;justify-content:center;margin-right:6px;font-weight:800}
+.tabwrap button:hover{color:var(--blue);background:var(--sky)}
+.tabwrap button.active{color:var(--navy);border-bottom-color:var(--blue)}
+.tabwrap button.active .n{background:var(--blue);color:#fff}
+.tabwrap button.hot .n{background:var(--gold);color:#fff}
+
+/* ===== Layout ===== */
+main{max-width:1180px;margin:0 auto;padding:26px 20px 60px}
+.panel{display:none;animation:fade .3s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sechead{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.sechead .kx{width:36px;height:36px;border-radius:9px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;flex:none}
+.sechead h2{font-size:22px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.sechead .tag{margin-left:auto;font-size:11.5px;color:var(--mut);text-align:right;line-height:1.45;flex:none}
+
+/* ===== Summary box ===== */
+.summary{background:linear-gradient(120deg,var(--sky),#fff);border:1px solid var(--sky2);border-left:6px solid var(--blue);border-radius:12px;padding:20px 22px;margin-bottom:22px;box-shadow:var(--shadow)}
+.summary .lbl{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--blue);letter-spacing:.04em;margin-bottom:9px}
+.summary .lbl::before{content:"★";font-size:13px}
+.summary p{font-size:17px;line-height:1.78;color:var(--ink);font-weight:500}
+.summary strong{color:var(--navy);font-weight:800;background:linear-gradient(transparent 60%,#ffe08a 60%);padding:0 1px}
+
+/* ===== Intro ===== */
+.intro{font-size:15.5px;color:var(--ink2);margin-bottom:18px;padding:0 2px}
+
+/* ===== Mobile scroll hint ===== */
+.mobilehint{display:none;font-size:12px;color:var(--blue);font-weight:700;margin:0 0 6px;text-align:center;background:var(--sky);border-radius:8px;padding:6px}
+
+/* ===== Accordion ===== */
+.acc{border:1px solid var(--line);border-radius:11px;overflow:hidden;margin-bottom:12px;background:#fff;box-shadow:var(--shadow)}
+.acc>summary{list-style:none;cursor:pointer;padding:16px 18px;font-weight:700;font-size:15.5px;color:var(--navy);display:flex;align-items:center;gap:10px;background:#fff;transition:.15s}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary:hover{background:var(--sky)}
+.acc>summary .chev{margin-left:auto;transition:.25s;color:var(--blue);font-size:13px}
+.acc[open]>summary{background:var(--navy);color:#fff;border-bottom:1px solid var(--line)}
+.acc[open]>summary .chev{transform:rotate(90deg);color:#fff}
+.acc[open]>summary .idx{background:rgba(255,255,255,.22);color:#fff}
+.acc .idx{background:var(--sky2);color:var(--navy);font-size:12px;font-weight:800;padding:2px 10px;border-radius:20px;flex:none}
+.acc .body{padding:16px 20px 20px}
+.acc .body>p{margin-bottom:8px;color:var(--ink2)}
+.acc .body ul{margin:6px 0 10px 4px;list-style:none}
+.acc .body ul li{position:relative;padding-left:16px;margin-bottom:8px;color:var(--ink2);line-height:1.62}
+.acc .body ul li::before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:2px;background:var(--blue)}
+.acc .body ul li strong{color:var(--navy)}
+.acc>summary .cbadge{margin-left:auto;font-size:11px;font-weight:800;padding:2px 8px;border-radius:20px;background:var(--red-bg);color:var(--red);border:1px solid #eaa79f;flex:none}
+.acc[open]>summary .cbadge{margin-left:0}
+.acc>summary .cbadge + .chev{margin-left:10px}
+
+/* ===== Violation detail fields ===== */
+.field{margin-bottom:13px}
+.field .flab{font-size:12px;font-weight:800;color:var(--blue);margin-bottom:4px;letter-spacing:.02em}
+.field .fbody{font-size:14px;color:var(--ink2);line-height:1.62}
+.field .fbody b{color:var(--navy)}
+.lawquote{background:var(--sky);border-left:3px solid var(--blue-l);border-radius:0 8px 8px 0;padding:10px 14px;font-size:13.5px;color:var(--navy2);margin:2px 0 0;line-height:1.6}
+.ptbl{width:100%;min-width:420px;border-collapse:collapse;font-size:13px;margin:2px 0}
+.ptbl th,.ptbl td{border:1px solid var(--line);padding:8px 8px;text-align:center}
+.ptbl thead th{background:var(--navy);color:#fff;font-size:12.5px}
+.ptbl tbody th{background:var(--sky);color:var(--navy);white-space:nowrap;font-size:12.5px}
+.ptbl td.na{color:#9aa7b8}
+.crimline{margin-top:6px;font-size:14px;color:var(--ink2)}
+.crimline b{color:var(--navy)}
+.violink{display:inline-flex;align-items:center;gap:5px;margin-top:12px;text-decoration:none;background:var(--red-bg);border:1px solid #eaa79f;color:var(--red);font-weight:700;font-size:12.5px;padding:8px 13px;border-radius:20px;transition:.15s}
+.violink:hover{background:var(--red);color:#fff}
+.violink::before{content:"📷"}
+
+/* ===== Substance chips ===== */
+.subchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:6px;margin-top:8px}
+.subchips span{background:var(--sky);border:1px solid var(--sky2);border-radius:6px;padding:6px 9px;font-size:12.5px;color:var(--navy2);display:flex;gap:6px}
+.subchips span i{color:var(--mut);font-style:normal;font-size:11px;font-weight:700;min-width:16px;text-align:right}
+
+/* ===== Badges ===== */
+.badge{display:inline-block;padding:2px 9px;border-radius:6px;font-size:12px;font-weight:800;line-height:1.55;white-space:nowrap}
+.b-red{background:var(--red-bg);color:var(--red);border:1px solid #eaa79f}
+.b-orange{background:var(--orange-bg);color:var(--orange);border:1px solid #e6c185}
+.b-blue{background:var(--pblue-bg);color:var(--pblue);border:1px solid #a3c6ec}
+.b-green{background:var(--green-bg);color:var(--green);border:1px solid #98d3b8}
+.legend{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 14px;font-size:12.5px;color:var(--mut);align-items:center}
+.legend .badge{font-size:11.5px}
+
+/* ===== Tables ===== */
+.tblwrap{overflow-x:auto;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:8px;-webkit-overflow-scrolling:touch}
+.tblwrap.flat{box-shadow:none;border:none}
+table.cmp{border-collapse:collapse;width:100%;min-width:660px;background:#fff;font-size:14px}
+.cmp thead th{background:var(--navy);color:#fff;padding:13px 12px;text-align:left;font-weight:700;font-size:13.5px;border-bottom:2px solid var(--blue)}
+.cmp tbody th{background:var(--sky);color:var(--navy);font-weight:800;text-align:left;padding:12px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:13.5px}
+.cmp tbody td{padding:12px;border-bottom:1px solid var(--line2);color:var(--ink2);vertical-align:top;line-height:1.58}
+.cmp tbody tr:hover td,.cmp tbody tr:hover th{background:#eef5fd}
+.cmp tbody tr:last-child td{border-bottom:none}
+.cmp thead th:first-child{background:var(--navy2)}
+.cmp td:first-child,.cmp th:first-child{font-weight:700}
+.cmp thead th.col-hot{background:var(--gold);color:#fff;border-bottom-color:var(--gold2)}
+.cmp td.col-hot{background:#fff9ec}
+
+/* ===== Compare cards ===== */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:18px}
+.pcard{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:12px;padding:16px 16px 14px;background:#fff;cursor:pointer;transition:.18s;box-shadow:var(--shadow)}
+.pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow-l);border-top-color:var(--gold)}
+.pcard:active{transform:translateY(-1px)}
+.pcard h4{font-size:15.5px;color:var(--navy);font-weight:800;margin-bottom:6px;display:flex;align-items:center;gap:7px}
+.pcard .law{font-size:12px;color:var(--mut);margin-bottom:9px}
+.pcard p{font-size:13px;color:var(--ink2);line-height:1.55}
+.pcard .go{margin-top:10px;font-size:12.5px;font-weight:800;color:var(--blue)}
+.pcard .ic{font-size:18px}
+
+/* ===== Info box ===== */
+.infobox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px;box-shadow:var(--shadow);margin:16px 0}
+.infobox h4{font-size:15px;color:var(--navy);font-weight:800;margin-bottom:11px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.infobox ul{list-style:none}
+.infobox ul li{position:relative;padding-left:20px;margin-bottom:10px;color:var(--ink2);line-height:1.65}
+.infobox ul li::before{content:"▸";position:absolute;left:2px;color:var(--blue);font-weight:800}
+.infobox ul li strong{color:var(--navy)}
+
+/* ===== Fact cards grid ===== */
+.factgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:11px;padding:15px 16px;box-shadow:var(--shadow)}
+.fcard .ft{font-size:12.5px;font-weight:800;color:var(--blue);margin-bottom:6px;letter-spacing:.02em}
+.fcard .fv{font-size:13.5px;color:var(--ink2);line-height:1.58}
+.fcard .fv b{color:var(--navy)}
+
+/* ===== Checklist ===== */
+.checklist{display:grid;gap:10px;margin:8px 0 6px}
+.chk{display:flex;align-items:flex-start;gap:12px;border:1px solid var(--line);border-radius:11px;padding:14px 15px;background:#fff;cursor:pointer;transition:.15s;box-shadow:var(--shadow)}
+.chk:hover{border-color:var(--blue);background:var(--sky)}
+.chk .box{width:25px;height:25px;border:2px solid var(--blue);border-radius:7px;flex:none;display:flex;align-items:center;justify-content:center;font-size:15px;color:#fff;transition:.15s;font-weight:800;margin-top:1px}
+.chk .ctxt{font-size:14.5px;color:var(--ink);line-height:1.55}
+.chk .ctxt .cn{font-weight:800;color:var(--navy);margin-right:6px}
+.chk.done{background:var(--green-bg);border-color:var(--green)}
+.chk.done .box{background:var(--green);border-color:var(--green)}
+.chk.done .ctxt{color:var(--mut);text-decoration:line-through}
+.chkbar{display:flex;align-items:center;gap:12px;margin:6px 0 14px;flex-wrap:wrap}
+.chkbar .prog{flex:1;min-width:150px;height:10px;background:var(--line2);border-radius:6px;overflow:hidden}
+.chkbar .prog>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--green));transition:.35s;border-radius:6px}
+.chkbar .pct{font-size:13px;font-weight:800;color:var(--navy)}
+.chkbar .reset{font-size:12.5px;color:var(--blue);cursor:pointer;font-weight:700;border:1px solid var(--line);padding:6px 13px;border-radius:20px;background:#fff}
+.chkbar .reset:hover{background:var(--sky)}
+
+/* ===== Flow diagram ===== */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:18px 0;position:relative}
+.fstep{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 14px;box-shadow:var(--shadow);position:relative;text-align:center}
+.fstep .fn{width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 9px;font-size:15px}
+.fstep h5{font-size:14px;color:var(--navy);font-weight:800;margin-bottom:6px}
+.fstep p{font-size:12.5px;color:var(--ink2);line-height:1.5}
+.flow .arw{position:absolute;top:50%;right:-9px;transform:translateY(-50%);z-index:2;color:var(--blue);font-size:20px;font-weight:800}
+
+/* ===== Note strip ===== */
+.notestrip{background:var(--sky);border:1px dashed var(--blue-l);border-radius:10px;padding:12px 16px;font-size:13px;color:var(--navy2);margin:14px 0;font-weight:500}
+.notestrip b{color:var(--navy)}
+.notestrip code{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12px}
+
+/* ===== Highlight cards (AI) ===== */
+.hlrow{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.hl-dark{flex:1;min-width:230px;background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:12px;padding:17px 19px;box-shadow:var(--shadow)}
+.hl-dark .k{font-size:12.5px;font-weight:800;color:#ffe08a;letter-spacing:.03em;margin-bottom:6px}
+.hl-dark .v{font-size:14.5px;font-weight:700;line-height:1.5}
+.hl-dark .v b{color:#ffe08a}
+.hl-light{flex:1;min-width:230px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:12px;padding:17px 19px;box-shadow:var(--shadow)}
+.hl-light .k{font-size:12.5px;font-weight:800;color:var(--blue);margin-bottom:6px}
+.hl-light .v{font-size:14px;color:var(--ink2);line-height:1.55}
+.hl-light .v b{color:var(--navy)}
+
+.contactbar{background:var(--navy);color:#fff;border-radius:11px;padding:15px 18px;margin-top:16px;font-size:13.5px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.contactbar b{color:#ffe08a}
+
+/* ===== Law links ===== */
+.lawbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px;box-shadow:var(--shadow);margin:16px 0}
+.lawbox h4{font-size:15px;color:var(--navy);font-weight:800;margin-bottom:4px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lawbox .desc{font-size:12.5px;color:var(--mut);margin-bottom:12px}
+.lawlinks{display:flex;flex-wrap:wrap;gap:9px}
+.lawlinks a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;background:var(--sky);border:1px solid var(--sky2);color:var(--navy);font-size:13px;font-weight:700;padding:9px 14px;border-radius:20px;transition:.15s}
+.lawlinks a:hover{background:var(--blue);color:#fff;border-color:var(--blue);transform:translateY(-2px)}
+.lawlinks a::before{content:"⚖";font-size:12px}
+.lawlinks a .go{font-size:10px;opacity:.6}
+.lawinline{display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:var(--blue);font-weight:700;font-size:12.5px;border-bottom:1px dashed var(--blue-l);padding-bottom:1px}
+.lawinline:hover{color:var(--navy)}
+.lawstatus-tbl{width:100%;min-width:0;font-size:13px;border-collapse:collapse;margin-top:4px}
+.lawstatus-tbl th,.lawstatus-tbl td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line2)}
+.lawstatus-tbl thead th{background:var(--navy);color:#fff;font-size:12.5px}
+.lawstatus-tbl td b{color:var(--navy)}
+.lawstatus-meta{font-size:12px;color:var(--mut);margin-top:8px}
+
+/* ===== Footer ===== */
+footer{background:var(--navy);color:#c8d6e8;padding:30px 20px;margin-top:20px}
+.fwrap{max-width:1180px;margin:0 auto}
+footer h4{color:#fff;font-size:14px;font-weight:800;margin-bottom:12px}
+footer ol{margin-left:18px;font-size:12.5px;line-height:1.9;color:#aabfd8}
+footer .disc{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.13);font-size:12px;color:#93aac9;line-height:1.65}
+footer .disc b{color:#ffe08a}
+footer .made{margin-top:12px;font-size:12.5px;color:#aabfd8}
+footer .made b{color:#fff}
+footer .made a{color:#9fc3ee;text-decoration:none;border-bottom:1px dashed #5f7ea6}
+footer .made a:hover{color:#fff}
+.printbtn{position:fixed;right:20px;bottom:20px;z-index:50;background:var(--navy);color:#fff;border:none;border-radius:30px;padding:13px 20px;font-size:13.5px;font-weight:800;cursor:pointer;box-shadow:var(--shadow-l);font-family:inherit;display:flex;align-items:center;gap:7px}
+.printbtn:hover{background:var(--blue)}
+
+/* ===== Responsive: 태블릿 ===== */
+@media(max-width:900px){
+  .flow{grid-template-columns:repeat(2,1fr);gap:12px}
+  .flow .arw{display:none}
+}
+@media(max-width:768px){
+  body{font-size:15.5px}
+  main{padding:22px 16px 54px}
+  .sechead h2{font-size:20px}
+  .summary p{font-size:16px}
+  .tabwrap button{padding:13px 13px;font-size:13px}
+  .mobilehint{display:block}
+  /* 홈 비교표: 첫 행(헤더)·첫 열(구분) 고정 */
+  .tblwrap.freeze{max-height:72vh;overflow:auto;-webkit-overflow-scrolling:touch}
+  .tblwrap.freeze table.cmp{border-collapse:separate;border-spacing:0}
+  .tblwrap.freeze thead th{position:sticky;top:0;z-index:5}
+  .tblwrap.freeze thead th:first-child{position:sticky;left:0;top:0;z-index:7}
+  .tblwrap.freeze tbody th{position:sticky;left:0;z-index:4;box-shadow:2px 0 5px rgba(13,36,64,.12)}
+  .tblwrap.freeze tbody td{border-bottom:1px solid var(--line2)}
+  .tblwrap.freeze tbody th{border-bottom:1px solid var(--line)}
+}
+/* ===== Responsive: 모바일 ===== */
+@media(max-width:600px){
+  header.site{padding:20px 16px 18px}
+  .brandtxt h1{font-size:18.5px;line-height:1.32}
+  .brandtxt h1 .sub{display:block;font-size:13.5px;margin-top:2px}
+  .sechead{gap:10px}
+  .sechead .kx{width:32px;height:32px;font-size:15px}
+  .sechead h2{font-size:18.5px}
+  .sechead .tag{display:none}
+  .summary{padding:16px 17px}
+  .summary p{font-size:15.5px;line-height:1.72}
+  .infobox{padding:15px 17px}
+  .lawbox{padding:15px 17px}
+  .tabwrap button{padding:12px 11px;font-size:12.5px}
+  .tabwrap button .n{width:18px;height:18px;margin-right:5px;font-size:10.5px}
+  .printbtn{right:14px;bottom:14px;padding:11px 16px;font-size:12.5px}
+  .flow{grid-template-columns:1fr}
+  .hlrow{flex-direction:column}
+  .acc>summary{font-size:14.5px;flex-wrap:wrap}
+}
+
+/* ===== Print ===== */
+@media print{
+  nav.tabs,.printbtn,.chkbar .reset,.mobilehint{display:none!important}
+  header.site{box-shadow:none}
+  .panel{display:block!important;page-break-before:always;animation:none}
+  .panel:first-of-type{page-break-before:avoid}
+  .sechead .tag{display:block}
+  .acc{break-inside:avoid}
+  details.acc>summary .chev{display:none}
+  details:not([open]) .body{display:block!important}
+  body{background:#fff;font-size:11.5px}
+  .summary,.infobox,.fcard,.pcard,.acc,.tblwrap,.lawbox{box-shadow:none}
+  a[href]::after{content:""}
+  @page{margin:14mm}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="hwrap">
+    <div class="brandrow">
+      <div class="emblem">🌤️</div>
+      <div class="brandtxt">
+        <div class="agency">기후에너지환경부 · 수도권대기환경청</div>
+        <h1>대기배출사업장 관리 직원교육 매뉴얼 <span class="sub">— 제도 안내 &amp; 점검 실무</span></h1>
+      </div>
+    </div>
+    <div class="hmeta">
+      <span>4개 제도 통합 안내</span>
+      <span>현장점검 실무</span>
+      <span>벌칙·행정처분 기준</span>
+      <span>기준시점 2026.7.</span>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="tabwrap" id="tabbar">
+    <button class="active" data-t="home"><span class="n">1</span>홈 · 4개 제도 비교</button>
+    <button class="hot" data-t="general"><span class="n">2</span>일반 대기배출사업장 점검</button>
+    <button data-t="integrated"><span class="n">3</span>통합환경관리</button>
+    <button data-t="total"><span class="n">4</span>총량관리</button>
+    <button data-t="haps"><span class="n">5</span>HAPs 비산배출</button>
+    <button data-t="ai"><span class="n">6</span>첨단감시장비 점검</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ 1. HOME ============ -->
+<section class="panel active" id="home">
+  <div class="sechead">
+    <div class="kx">1</div>
+    <h2>4개 제도 한눈 비교</h2>
+    <div class="tag">담당자의 첫 판단<br>= 적용 제도 식별</div>
+  </div>
+  <p class="intro">대기배출사업장은 규모·업종·소재지에 따라 <strong style="color:var(--navy);font-weight:700">4개 제도가 각각 또는 중첩</strong> 적용됩니다. 담당자의 첫 판단은 <b>'이 사업장에 어떤 제도가 적용되는가'</b>입니다. 아래 표에서 제도를 식별한 뒤, 카드를 눌러 상세 탭으로 이동하세요.</p>
+
+  <div class="mobilehint">← 표를 좌우·상하로 넘겨서 보세요 (첫 행·첫 열 고정) →</div>
+  <div class="tblwrap freeze">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th>구분</th>
+          <th class="col-hot">일반 대기배출사업장</th>
+          <th>통합환경관리 사업장</th>
+          <th>총량관리 사업장</th>
+          <th>HAPs 비산배출시설</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th>근거 법령</th>
+          <td class="col-hot">대기환경보전법 제23조·제31조·제39조</td>
+          <td>환경오염시설의 통합관리에 관한 법률(환경오염시설법) 제6조</td>
+          <td>대기관리권역의 대기환경개선에 관한 특별법(대기관리권역법) 제15조·제17조</td>
+          <td>대기환경보전법 제38조의2, 시행규칙 별표 10의2</td></tr>
+        <tr><th>적용 대상</th>
+          <td class="col-hot">대기오염물질 배출시설 설치 사업장(먼지·SOx·NOx 3종 발생량 합계 기준 1~5종)</td>
+          <td>시행령 별표 1의 19개 업종 중 대기 1·2종(대기오염물질 연 20톤 이상 발생) 또는 폐수 일 700㎥ 이상 배출 사업장</td>
+          <td>대기관리권역 내 1~3종 사업장 중 최근 2년간 어느 한 해라도 연간 NOx 4톤·SOx 4톤·먼지 0.2톤 중 <b>하나라도 초과</b>(각 기준 개별 적용)</td>
+          <td>시행령 별표 9의2의 39개 업종(Ⅰ~Ⅳ업종), 공장등록증 업종코드로 판단</td></tr>
+        <tr><th>관리 물질</th>
+          <td class="col-hot">대기오염물질 64종(특정대기유해물질 35종 포함)</td>
+          <td>매체 통합 관리(7개 법률 10개 인허가: 대기·폐수·소음진동·악취·비산먼지·VOC·비산배출·비점오염·토양·폐기물)</td>
+          <td>NOx, SOx, 먼지(TSP) 3종</td>
+          <td>관리대상물질(공통 35종 + 업종별 물질)</td></tr>
+        <tr><th>인허가 형태</th>
+          <td class="col-hot">설치 허가 또는 신고(특정대기유해물질 기준농도 이상, 특별대책지역은 허가)</td>
+          <td>통합허가(허가배출기준·허가조건 설정, 5년마다 재검토 — 조기허가 사업장 최대 8년)</td>
+          <td>사업장설치 허가 + 배출허용총량 할당(5년 단위·연도별)</td>
+          <td>설치·운영 신고(통합허가 사업장은 통합허가에 포함)</td></tr>
+        <tr><th>인허가·관리 기관</th>
+          <td class="col-hot">시·도지사(지자체)</td>
+          <td>기후에너지환경부(유역·지방환경청, 환경전문심사원 기술검토)</td>
+          <td>환경부(통합관리사업장 등)·시·도 / 수도권은 수도권대기환경청 대기총량과 수행</td>
+          <td>관할 환경청(신고 수리·보고서 검토·수시점검), 한국환경공단(3년 주기 정기점검)</td></tr>
+        <tr><th>사업장 핵심 의무</th>
+          <td class="col-hot">가동개시 신고, 운영기록, 자가측정, 배출허용기준 준수</td>
+          <td>허가배출기준·허가조건 준수, 연간보고서, 통합환경관리인 선임</td>
+          <td>모든 배출구 TMS 부착, 배출량 산정·보고, 할당량 준수(잔여량 거래·이월 가능)</td>
+          <td>시설관리기준 이행, 운영기록부(3년 보존), 최초·연간 점검보고서, 정기점검 수검</td></tr>
+        <tr><th>위반 시 대표 조치</th>
+          <td class="col-hot">방지시설 미가동 7년 이하 징역·1억원 이하 벌금 / 배출시설 미신고 5년·5천만원 / 개선명령→조업정지→허가취소</td>
+          <td>개선명령·허가취소·과징금(법 제14조·제22조·제23조)</td>
+          <td>무허가 설치 7년·2억원 / 총량 초과 시 총량초과과징금 + 차년도 할당량 감량(초과량의 최대 2배)</td>
+          <td>조치명령 미이행 5년·5천만원 / 미신고·정기점검 미수검 벌금 300만원 이하</td></tr>
+        <tr><th>관련 시스템</th>
+          <td class="col-hot">SEMS(대기배출원관리시스템)</td>
+          <td>통합환경허가시스템</td>
+          <td>사업장 대기오염물질 관리시스템</td>
+          <td>비산배출시설 정기점검 시스템(haps.nier.go.kr/keco)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="cards">
+    <div class="pcard" data-go="general">
+      <h4><span class="ic">🏭</span>일반 대기배출사업장</h4>
+      <div class="law">대기환경보전법 제23·31·39조</div>
+      <p>인허가·시설 적정운영·자가측정의 3대 축. 점검 실무의 최대 비중.</p>
+      <div class="go">상세 보기 →</div>
+    </div>
+    <div class="pcard" data-go="integrated">
+      <h4><span class="ic">🔗</span>통합환경관리</h4>
+      <div class="law">환경오염시설법 제6조</div>
+      <p>19개 업종 대기·수질 1·2종을 하나의 허가로 통합(7법 10인허가).</p>
+      <div class="go">상세 보기 →</div>
+    </div>
+    <div class="pcard" data-go="total">
+      <h4><span class="ic">📊</span>총량관리</h4>
+      <div class="law">대기관리권역법 제15·17조</div>
+      <p>NOx·SOx·먼지에 5년 단위 총량 할당, 전 배출구 TMS 부착.</p>
+      <div class="go">상세 보기 →</div>
+    </div>
+    <div class="pcard" data-go="haps">
+      <h4><span class="ic">💨</span>HAPs 비산배출</h4>
+      <div class="law">대기환경보전법 제38조의2</div>
+      <p>39개 업종 시설 신고·관리기준 이행, 공단 3년 주기 정기점검.</p>
+      <div class="go">상세 보기 →</div>
+    </div>
+  </div>
+
+  <div class="infobox">
+    <h4>🔍 제도 간 관계 (핵심 4가지)</h4>
+    <ul>
+      <li><strong>통합허가 우선</strong> — 통합허가를 받으면 환경오염시설법을 우선 적용하고, 규정 없는 사항만 개별법 적용. <strong>비산배출시설 신고도 통합허가에 포함</strong>됩니다.</li>
+      <li><strong>총량 허가·할당의 소관</strong> — 통합허가 사업장의 총량 허가·할당은 <strong>환경부 소관</strong>, 그 외는 시·도.</li>
+      <li><strong>HAPs 정기점검 기산일</strong> — 신고 사업장은 <strong>최초 신고일</strong>, 통합허가 사업장은 <strong>최초 허가일</strong> 기준.</li>
+      <li><strong>4개 제도 중첩 가능</strong> — 한 사업장에 4개 제도가 모두 중첩될 수 있음(예: 대기관리권역 내 1종 통합관리사업장이 비산배출 39개 업종에 해당하는 경우).</li>
+    </ul>
+  </div>
+
+  <div class="lawbox">
+    <h4>⚖ 법령 바로가기 — 국가법령정보센터(law.go.kr)</h4>
+    <div class="desc">클릭 시 해당 법령의 <b>현행 원문</b>이 국가법령정보센터에서 열립니다. 개정·시행 여부는 항상 원문으로 최종 확인하세요.</div>
+    <div class="lawlinks">
+      <a href="https://www.law.go.kr/법령/대기환경보전법" target="_blank" rel="noopener">대기환경보전법 <span class="go">↗</span></a>
+      <a href="https://www.law.go.kr/법령/환경오염시설의통합관리에관한법률" target="_blank" rel="noopener">환경오염시설법 <span class="go">↗</span></a>
+      <a href="https://www.law.go.kr/법령/대기관리권역의대기환경개선에관한특별법" target="_blank" rel="noopener">대기관리권역법 <span class="go">↗</span></a>
+      <a href="https://www.law.go.kr/법령/대기환경보전법시행령" target="_blank" rel="noopener">대기환경보전법 시행령 <span class="go">↗</span></a>
+      <a href="https://www.law.go.kr/법령/대기환경보전법시행규칙" target="_blank" rel="noopener">시행규칙 <span class="go">↗</span></a>
+    </div>
+  </div>
+
+  <div class="lawbox">
+    <h4>🔄 현행 법령 상태 <span style="font-weight:600;font-size:12px;color:var(--mut)">— 국가법령정보 API 자동 갱신</span></h4>
+    <div class="desc">아래 표는 <b>update_law.py</b>(GitHub Actions) 실행 시 국가법령정보 공동활용 API로 자동 갱신됩니다. 스크립트 미실행 시 기본 안내가 표시됩니다.</div>
+    <!-- LAW-STATUS:START -->
+    <div id="lawstatus">
+      <div class="notestrip" style="margin:0"><b>자동 갱신 대기 중:</b> 갱신 스크립트를 아직 실행하지 않았습니다. GitHub Actions(또는 로컬)에서 <code>update_law.py</code>를 실행하면 각 법령의 시행일자·공포번호·소관부처가 이 영역에 채워집니다.</div>
+    </div>
+    <!-- LAW-STATUS:END -->
+  </div>
+</section>
+
+<!-- ============ 2. GENERAL ============ -->
+<section class="panel" id="general">
+  <div class="sechead">
+    <div class="kx" style="background:var(--gold)">2</div>
+    <h2>일반 대기배출사업장 점검</h2>
+    <div class="tag">★ 점검 실무<br>최대 비중</div>
+  </div>
+
+  <div class="summary">
+    <div class="lbl">핵심 요약</div>
+    <p>일반 대기배출사업장은 대기오염물질 배출시설을 설치한 사업장으로, <strong>먼지·황산화물·질소산화물 3종 발생량 합계에 따라 1~5종</strong>으로 구분한다. 관리물질은 <strong>대기오염물질 64종</strong>(<strong>특정대기유해물질 35종</strong> 포함)이며, 특정대기유해물질을 기준농도 이상 배출하거나 특별대책지역에 있으면 <strong>설치 허가</strong>, 그 밖에는 <strong>설치 신고</strong> 대상이다. 인허가·관리기관은 <strong>시·도지사(지자체)</strong>이며, 사업장은 <strong>가동개시 신고·운영기록·자가측정·배출허용기준 준수</strong> 의무를 진다.</p>
+  </div>
+
+  <div class="factgrid">
+    <div class="fcard"><div class="ft">적용 대상</div><div class="fv">대기오염물질 배출시설 설치 사업장 (발생량 기준 <b>1~5종</b>)</div></div>
+    <div class="fcard"><div class="ft">관리 물질</div><div class="fv">대기오염물질 <b>64종</b>(이 중 특정대기유해물질 <b>35종</b> 포함)</div></div>
+    <div class="fcard"><div class="ft">사업장 종 규모</div><div class="fv"><b>먼지·황산화물(SOx)·질소산화물(NOx) 3종 발생량 합계</b> 기준(방지시설 통과 전 연간 발생량)<br>1종 <b>연 80톤↑</b> / 2종 20~80톤 / 3종 10~20톤 / 4종 2~10톤 / 5종 <b>2톤 미만</b></div></div>
+    <div class="fcard"><div class="ft">인허가 형태 · 기관</div><div class="fv">특정대기유해물질 기준농도 이상·특별대책지역 <b>허가</b> / 그 외 <b>신고</b> — 관리기관 <b>시·도지사</b></div></div>
+  </div>
+
+  <h3 style="font-size:16px;color:var(--navy);font-weight:800;margin:26px 0 8px">위반유형별 조문 · 관리방법 · 처분기준 <span style="font-weight:600;font-size:12.5px;color:var(--mut)">— 제목을 눌러 상세 확인</span></h3>
+  <div class="legend">
+    형사처벌 있는 위반: <span class="badge b-red">형사</span> 표시 · 처분표는 위반 차수(1~4차)별 행정처분·과태료
+  </div>
+
+  <details class="acc">
+    <summary><span class="idx">1</span>배출허용기준 초과 (대책지역)<span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제16조</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">배출시설에서 배출되는 대기오염물질이 대기환경기준 등을 초과한 경우</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">활성탄·세정수·약품 등을 주기적으로 교체하고 차압·유량 등 운전지표를 상시 확인하여 방지시설이 적정 가동되도록 관리</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>개선명령</td><td>개선명령</td><td>개선명령</td><td>조업정지</td></tr>
+        <tr><th>과태료(만원)</th><td class="na">-</td><td class="na">-</td><td class="na">-</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — 해당 조문에 대해 별도의 형사처벌 규정 없음</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">2</span>배출허용기준 초과 (대책지역 외)<span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제16조</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">배출시설에서 배출되는 대기오염물질이 대기환경기준 등을 초과한 경우</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">방지시설 소모품(흡착제·약품·여재 등) 교체주기 준수와 운전지표(차압·pH·전류 등) 점검으로 배출허용기준 이탈을 예방</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>개선명령</td><td>개선명령</td><td>조업정지</td><td>허가취소 또는 폐쇄</td></tr>
+        <tr><th>과태료(만원)</th><td class="na">-</td><td class="na">-</td><td class="na">-</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — 해당 조문에 대해 별도의 형사처벌 규정 없음</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">3</span>배출시설 미신고<span class="cbadge">형사</span><span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제23조제1항</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">배출시설을 설치하려는 자는 대통령령으로 정하는 바에 따라 시ㆍ도지사의 허가를 받거나 시ㆍ도지사에게 신고하여야 한다.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">신규 배출시설 설치·증설 전 관할 행정기관에 배출시설 신고를 완료한 후 설치·가동</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>사용중지명령</td><td>폐쇄명령</td><td class="na">-</td><td class="na">-</td></tr>
+        <tr><th>과태료(만원)</th><td class="na">-</td><td class="na">-</td><td class="na">-</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — <span class="badge b-red">형사</span> 5년 이하 징역 또는 5천만 원 이하 벌금</div>
+      <a class="violink" href="https://blog.naver.com/blueskymamo/224134689101" target="_blank" rel="noopener">위반사례 사진 확인하기</a>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">4</span>변경신고 미이행<span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제23조제3항</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">제23조제1항에 따라 신고를 한 자가 신고한 사항을 변경하려면 환경부령으로 정하는 바에 따라 변경신고를 하여야 한다.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">시설의 증설·폐쇄 등 신고사항 변동 시 관할 행정기관에 변경신고를 이행</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>경고</td><td>경고</td><td>조업정지 5일</td><td>조업정지 10일</td></tr>
+        <tr><th>과태료(만원)</th><td>60</td><td>80</td><td>100</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — 해당 조문에 대해 별도의 형사처벌 규정 없음</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">5</span>가동개시 미신고<span class="cbadge">형사</span><span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제30조제1항</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">사업자는 배출시설이나 방지시설의 설치를 완료하거나 배출시설의 변경을 완료하여 그 배출시설이나 방지시설을 가동하려면 환경부령으로 정하는 바에 따라 미리 환경부장관 또는 시ㆍ도지사에게 가동개시 신고를 하여야 한다.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">배출시설 및 방지시설의 설치(또는 변경) 후 실제 가동 전 가동개시 신고를 하고 시설 운영</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>경고</td><td>허가취소 또는 폐쇄</td><td class="na">-</td><td class="na">-</td></tr>
+        <tr><th>과태료(만원)</th><td class="na">-</td><td class="na">-</td><td class="na">-</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — <span class="badge b-red">형사</span> 1년 이하 징역 또는 1천만 원 이하 벌금</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">6</span>방지시설 미가동<span class="cbadge">형사</span><span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제31조제1항제1호</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">배출시설을 가동할 때에 방지시설을 가동하지 아니하거나 오염도를 낮추기 위하여 배출시설에서 나오는 오염물질에 공기를 섞어 배출하는 행위.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">배출시설 가동 시 방지시설을 반드시 가동하고 운영</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>조업정지 10일</td><td>조업정지 30일</td><td>허가취소 또는 폐쇄</td><td class="na">-</td></tr>
+        <tr><th>과태료(만원)</th><td class="na">-</td><td class="na">-</td><td class="na">-</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — <span class="badge b-red">형사</span> 7년 이하 징역 또는 1억 원 이하 벌금</div>
+      <a class="violink" href="https://m.blog.naver.com/blueskymamo/224134693237?referrerCode=1" target="_blank" rel="noopener">위반사례 사진 확인하기</a>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">7</span>공기조절장치 또는 가지배출관 설치<span class="cbadge">형사</span><span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제31조제1항제2호</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">방지시설을 거치지 아니하고 오염물질을 배출할 수 있는 공기 조절장치나 가지 배출관 등을 설치하는 행위.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">공기희석·우회배출이 발생하지 않도록 배출가스 흐름(덕트·댐퍼·바이패스)을 도면과 일치하게 관리하고 임의 개조를 금지</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>조업정지 10일</td><td>조업정지 30일</td><td>허가취소 또는 폐쇄</td><td>허가취소 또는 폐쇄</td></tr>
+        <tr><th>과태료(만원)</th><td class="na">-</td><td class="na">-</td><td class="na">-</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — <span class="badge b-red">형사</span> 5년 이하 징역 또는 5천만 원 이하 벌금</div>
+      <a class="violink" href="https://blog.naver.com/blueskymamo/224134713257" target="_blank" rel="noopener">위반사례 사진 확인하기</a>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">8</span>부식·마모 방치<span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제31조제1항제3호</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">부식이나 마모로 인하여 오염물질이 새나가는 배출시설이나 방지시설을 정당한 사유 없이 방치하는 행위.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">덕트·집진기·스크러버 등 부식·마모 취약부위를 정기 점검해 누설·파손 징후 발견 시 즉시 보수·교체</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>경고</td><td>조업정지 10일</td><td>조업정지 30일</td><td>허가취소 또는 폐쇄</td></tr>
+        <tr><th>과태료(만원)</th><td>200</td><td>200</td><td>200</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — 해당 조문에 대해 별도의 형사처벌 규정 없음</div>
+      <a class="violink" href="https://blog.naver.com/blueskymamo/224134751709" target="_blank" rel="noopener">위반사례 사진 확인하기</a>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">9</span>방지시설 훼손 방치<span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제31조제1항제4호</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">방지시설에 딸린 기계와 기구류의 고장이나 훼손을 정당한 사유 없이 방치한 행위.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">배출시설과 방지시설 사이의 관로 등에서 훼손되어 공기가 새어나오거나 빨려들어가는 부분을 찾아 보수</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>경고</td><td>조업정지 10일</td><td>조업정지 20일</td><td>조업정지 30일</td></tr>
+        <tr><th>과태료(만원)</th><td>200</td><td>200</td><td>200</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — 해당 조문에 대해 별도의 형사처벌 규정 없음</div>
+      <a class="violink" href="https://blog.naver.com/blueskymamo/224134756342" target="_blank" rel="noopener">위반사례 사진 확인하기</a>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">10</span>운영기록부 미작성 또는 허위작성<span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제31조제2항</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">사업자는 조업을 할 때에는 환경부령으로 정하는 바에 따라 그 배출시설과 방지시설의 운영에 관한 사항을 사실대로 기록하여 보존하여야 한다.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">매일 운영기록사항을 거짓 없이 사실대로 기록 / 방지시설 면제 시설은 가동시간 기록</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>경고</td><td>경고</td><td>경고</td><td>조업정지 20일</td></tr>
+        <tr><th>과태료(만원)</th><td>100</td><td>200</td><td>300</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — 해당 조문에 대해 별도의 형사처벌 규정 없음</div>
+      <a class="violink" href="https://blog.naver.com/blueskymamo/224134757850" target="_blank" rel="noopener">위반사례 사진 및 작성예시 확인하기</a>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">11</span>자가측정 미이행<span class="cbadge">형사</span><span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제39조제1항</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">사업자가 그 배출시설을 운영할 때에는 나오는 오염물질을 자가측정하거나 측정대행업자에게 측정하게 하여 그 결과를 사실대로 기록하고 보존하여야 한다.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">법정 주기와 방법에 따라 자가측정을 계획적으로 실시하고 측정결과를 체계적으로 보관</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>경고</td><td>경고</td><td>조업정지 10일</td><td>조업정지 30일</td></tr>
+        <tr><th>과태료(만원)</th><td class="na">-</td><td class="na">-</td><td class="na">-</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — <span class="badge b-red">형사</span> 5년 이하 징역 또는 5천만 원 이하 벌금</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">12</span>자가측정 거짓기록<span class="cbadge">형사</span><span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제39조제1항</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">자가측정 결과를 사실대로 기록하고 환경부령으로 정하는 바에 따라 보존하여야 한다.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">자가측정 결과를 원자료 기반으로 그대로 기록</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>조업정지 30일</td><td>허가취소 또는 폐쇄</td><td class="na">-</td><td class="na">-</td></tr>
+        <tr><th>과태료(만원)</th><td class="na">-</td><td class="na">-</td><td class="na">-</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — <span class="badge b-red">형사</span> 5년 이하 징역 또는 5천만 원 이하 벌금</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">13</span>환경기술인 미선임<span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제40조제1항</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">사업자는 배출시설과 방지시설의 정상적인 운영ㆍ관리를 위하여 환경기술인을 임명하여야 한다.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">배출시설 운영 사업장은 법정 자격요건에 맞는 환경기술인을 기한 내 선임하고 선임 사실을 관련 절차에 따라 관리</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>선임명령</td><td>경고</td><td>조업정지 5일</td><td>조업정지 10일</td></tr>
+        <tr><th>과태료(만원)</th><td>300</td><td>300</td><td>300</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — 해당 조문에 대해 별도의 형사처벌 규정 없음</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">14</span>환경기술인 준수사항 미이행<span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제40조제2항</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">환경기술인은 배출시설 및 방지시설의 운영결과를 기록ㆍ보관하여야 하며, 사업장에 상근하는 등 환경부령으로 정하는 준수사항을 지켜야 한다.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">환경기술인은 방지시설 적정가동·기록관리·자가측정·이상 시 즉시조치 등 법정 준수사항을 정기 점검으로 이행</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td>경고</td><td>경고</td><td>경고</td><td>조업정지 5일</td></tr>
+        <tr><th>과태료(만원)</th><td>60</td><td>80</td><td>100</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — 해당 조문에 대해 별도의 형사처벌 규정 없음</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="idx">15</span>환경기술인 교육 미이수<span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="field"><div class="flab">근거 조문</div><div class="fbody">대기환경보전법 제77조제1항</div></div>
+      <div class="field"><div class="flab">법 조문(원문)</div><div class="lawquote">환경기술인을 고용한 자는 환경부령으로 정하는 바에 따라 해당하는 자에게 교육을 받게 하여야 한다.</div></div>
+      <div class="field"><div class="flab">관리 방법</div><div class="fbody">환경기술인은 법정교육을 기한 내 이수하고 수료증 등 증빙을 상시 비치·관리(임명 후 1년 이내, 보수교육 3년 이내)</div></div>
+      <div class="field"><div class="flab">행정처분 · 과태료</div>
+        <div class="tblwrap flat"><table class="ptbl"><thead><tr><th>구분</th><th>1차</th><th>2차</th><th>3차</th><th>4차</th></tr></thead>
+        <tbody><tr><th>행정처분</th><td class="na">-</td><td class="na">-</td><td class="na">-</td><td class="na">-</td></tr>
+        <tr><th>과태료(만원)</th><td>60</td><td>80</td><td>100</td><td class="na">-</td></tr></tbody></table></div>
+      </div>
+      <div class="crimline"><b>형사처벌</b> — 해당 조문에 대해 별도의 형사처벌 규정 없음</div>
+    </div>
+  </details>
+
+  <h3 style="font-size:16px;color:var(--navy);font-weight:800;margin:26px 0 8px">관리대상 물질 목록</h3>
+  <details class="acc">
+    <summary><span class="idx">64</span>대기오염물질 64종 <span style="font-weight:600;font-size:12.5px;color:var(--mut);margin-left:6px">(대기환경보전법 제2조 제1항)</span><span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="subchips">
+        <span><i>1</i>입자상물질</span><span><i>2</i>브롬 및 그 화합물</span><span><i>3</i>알루미늄 및 그 화합물</span><span><i>4</i>바나듐 및 그 화합물</span><span><i>5</i>망간화합물</span><span><i>6</i>철 및 그 화합물</span><span><i>7</i>아연 및 그 화합물</span><span><i>8</i>셀렌 및 그 화합물</span><span><i>9</i>안티몬 및 그 화합물</span><span><i>10</i>주석 및 그 화합물</span><span><i>11</i>텔루륨 및 그 화합물</span><span><i>12</i>바륨 및 그 화합물</span><span><i>13</i>일산화탄소</span><span><i>14</i>암모니아</span><span><i>15</i>질소산화물</span><span><i>16</i>황산화물</span><span><i>17</i>황화수소</span><span><i>18</i>황화메틸</span><span><i>19</i>이황화메틸</span><span><i>20</i>메르캅탄류</span><span><i>21</i>아민류</span><span><i>22</i>사염화탄소</span><span><i>23</i>이황화탄소</span><span><i>24</i>탄화수소</span><span><i>25</i>인 및 그 화합물</span><span><i>26</i>붕소화합물</span><span><i>27</i>아닐린</span><span><i>28</i>벤젠</span><span><i>29</i>스틸렌</span><span><i>30</i>아크롤레인</span><span><i>31</i>카드뮴 및 그 화합물</span><span><i>32</i>시안화물</span><span><i>33</i>납 및 그 화합물</span><span><i>34</i>크롬 및 그 화합물</span><span><i>35</i>비소 및 그 화합물</span><span><i>36</i>수은 및 그 화합물</span><span><i>37</i>구리 및 그 화합물</span><span><i>38</i>염소 및 그 화합물</span><span><i>39</i>불소화물</span><span><i>40</i>석면</span><span><i>41</i>니켈 및 그 화합물</span><span><i>42</i>염화비닐</span><span><i>43</i>다이옥신</span><span><i>44</i>페놀 및 그 화합물</span><span><i>45</i>베릴륨 및 그 화합물</span><span><i>46</i>프로필렌옥사이드</span><span><i>47</i>폴리염화비페닐</span><span><i>48</i>클로로포름</span><span><i>49</i>포름알데히드</span><span><i>50</i>아세트알데히드</span><span><i>51</i>벤지딘</span><span><i>52</i>1,3-부타디엔</span><span><i>53</i>다환 방향족 탄화수소류</span><span><i>54</i>에틸렌옥사이드</span><span><i>55</i>디클로로메탄</span><span><i>56</i>테트라클로로에틸렌</span><span><i>57</i>1,2-디클로로에탄</span><span><i>58</i>에틸벤젠</span><span><i>59</i>트리클로로에틸렌</span><span><i>60</i>아크릴로니트릴</span><span><i>61</i>히드라진</span><span><i>62</i>아세트산비닐</span><span><i>63</i>비스(2-에틸헥실) 프탈레이트</span><span><i>64</i>디메틸포름아미드</span>
+      </div>
+    </div>
+  </details>
+  <details class="acc">
+    <summary><span class="idx">35</span>특정대기유해물질 35종 <span style="font-weight:600;font-size:12.5px;color:var(--mut);margin-left:6px">(대기환경보전법 제2조 제9항)</span><span class="chev">▶</span></summary>
+    <div class="body">
+      <div class="subchips">
+        <span><i>1</i>카드뮴 및 그 화합물</span><span><i>2</i>시안화수소</span><span><i>3</i>납 및 그 화합물</span><span><i>4</i>폴리염화비페닐</span><span><i>5</i>크롬 및 그 화합물</span><span><i>6</i>비소 및 그 화합물</span><span><i>7</i>수은 및 그 화합물</span><span><i>8</i>프로필렌 옥사이드</span><span><i>9</i>염소 및 염화수소</span><span><i>10</i>불소화물</span><span><i>11</i>석면</span><span><i>12</i>니켈 및 그 화합물</span><span><i>13</i>염화비닐</span><span><i>14</i>다이옥신</span><span><i>15</i>페놀 및 그 화합물</span><span><i>16</i>베릴륨 및 그 화합물</span><span><i>17</i>벤젠</span><span><i>18</i>사염화탄소</span><span><i>19</i>이황화메틸</span><span><i>20</i>아닐린</span><span><i>21</i>클로로포름</span><span><i>22</i>포름알데히드</span><span><i>23</i>아세트알데히드</span><span><i>24</i>벤지딘</span><span><i>25</i>1,3-부타디엔</span><span><i>26</i>다환 방향족 탄화수소류</span><span><i>27</i>에틸렌옥사이드</span><span><i>28</i>디클로로메탄</span><span><i>29</i>스틸렌</span><span><i>30</i>테트라클로로에틸렌</span><span><i>31</i>1,2-디클로로에탄</span><span><i>32</i>에틸벤젠</span><span><i>33</i>트리클로로에틸렌</span><span><i>34</i>아크릴로니트릴</span><span><i>35</i>히드라진</span>
+      </div>
+    </div>
+  </details>
+
+  <h3 style="font-size:16px;color:var(--navy);font-weight:800;margin:26px 0 6px">현장점검 7대 확인사항 <span style="font-weight:600;font-size:12.5px;color:var(--mut)">— 클릭하여 점검 진행</span></h3>
+  <div class="chkbar">
+    <div class="prog"><i id="prog"></i></div>
+    <span class="pct" id="pct">0 / 7 완료</span>
+    <span class="reset" id="chkreset">초기화</span>
+  </div>
+  <div class="checklist" id="checklist">
+    <div class="chk"><div class="box">✓</div><div class="ctxt"><span class="cn">①</span>대기배출시설 해당 여부 (시행규칙 별표 3 대조)</div></div>
+    <div class="chk"><div class="box">✓</div><div class="ctxt"><span class="cn">②</span>설치 허가·신고</div></div>
+    <div class="chk"><div class="box">✓</div><div class="ctxt"><span class="cn">③</span>가동개시 신고</div></div>
+    <div class="chk"><div class="box">✓</div><div class="ctxt"><span class="cn">④</span>변경 허가·신고</div></div>
+    <div class="chk"><div class="box">✓</div><div class="ctxt"><span class="cn">⑤</span>운영기록부</div></div>
+    <div class="chk"><div class="box">✓</div><div class="ctxt"><span class="cn">⑥</span>자가측정 (항목·주기·기준 준수)</div></div>
+    <div class="chk"><div class="box">✓</div><div class="ctxt"><span class="cn">⑦</span>배출·방지시설 적정운영 <span style="color:var(--mut);font-size:12.5px">(미가동·가지배관·공기희석·훼손 방치 등 금지행위)</span></div></div>
+  </div>
+</section>
+
+<!-- ============ 3. INTEGRATED ============ -->
+<section class="panel" id="integrated">
+  <div class="sechead">
+    <div class="kx">3</div>
+    <h2>통합환경관리 사업장</h2>
+    <div class="tag">환경오염시설법<br>기준시점 '26.7.</div>
+  </div>
+
+  <div class="summary">
+    <div class="lbl">핵심 요약</div>
+    <p>환경영향이 큰 <strong>19개 업종</strong>의 대기·수질 1·2종 사업장을 사업장 단위 <strong>하나의 허가로 통합 관리</strong>한다(7개 법률 10개 인허가 통합). 허가기관은 <strong>기후에너지환경부(유역·지방환경청)</strong>이며, 허가조건·허가배출기준은 <strong>5년마다 재검토</strong>한다(조기허가 사업장 최대 8년).</p>
+  </div>
+
+  <div class="infobox">
+    <h4>📌 주요 내용</h4>
+    <ul>
+      <li><strong>대상</strong> — 시행령 별표 1의 19개 업종 중 ① 대기오염물질 발생량 <strong>연 20톤 이상</strong> 또는 ② 폐수 <strong>일 700㎥ 이상</strong>(대기·수질 모두 3~5종이면 비대상). '17년부터 업종별 단계 시행, 기존 사업장은 시행일부터 <strong>4년 유예</strong>.</li>
+      <li><strong>핵심 절차</strong> — (허가 신청 전 <strong>사전협의</strong> 가능) → 배출영향분석 → 허가배출기준 설정(<strong>최적가용기법 BAT</strong> 적용 시 최대치) → 통합환경허가시스템으로 신청 → <strong>환경전문심사원(한국환경공단) 기술검토</strong> → 허가 → 가동개시 신고 → 사후관리.</li>
+      <li><strong>가동개시 신고 후 15일 이내</strong> 현장확인, 부적합 시 <strong>6개월 이내</strong> 개선명령.</li>
+      <li><strong>허가배출기준 초과 판정</strong> — 대기 30분 평균치 <strong>연속 3회 이상</strong> 또는 <strong>1주 8회 이상</strong> 초과 등.</li>
+      <li><strong>변경허가</strong> — 새로운 오염물질 발생, 대기 발생량 대폭 증가(예: 1,000톤 미만 사업장은 30% 이상 증가), 폐수 일 배출량 30% 또는 700㎥ 이상 증가, 배출구 신설 등. <strong>변경신고</strong>: 시설·방지시설 증설·교체·폐쇄, 연료·원료 변경, 명칭·대표자 변경(3개월 이내) 등.</li>
+      <li><strong>사업장 의무</strong> — 자가측정·기록보존, 연간보고서(통합환경허가시스템 제출), 확정배출량 반기별 제출(부과기준일부터 30일 이내), <strong>통합환경관리인 선임</strong>('24.1.1. 이후 허가 사업장은 허가 후 30일 이내 신고).</li>
+      <li><strong>담당자 점검 포인트</strong> — 허가조건 이행, 변경허가·신고 누락(증설·연료 변경), 측정기기 운영, 연간보고서 제출, 관리인 선임 여부.</li>
+    </ul>
+  </div>
+
+  <div class="infobox">
+    <h4>📋 통합되는 인허가 <span style="font-weight:600;font-size:12px;color:var(--mut)">— 7개 법률 · 10개 인허가(공식 표기)</span></h4>
+    <p style="font-size:14px;color:var(--ink2);margin-bottom:12px;line-height:1.62">개별 환경 매체별로 <b>따로 받던 인허가를 사업장 단위 하나의 통합허가로 묶는</b> 제도입니다. 통합허가를 받으면 아래 개별법의 인허가를 각각 받은 것으로 봅니다.</p>
+    <div class="mobilehint">← 표를 좌우로 넘겨서 보세요 →</div>
+    <div class="tblwrap"><table class="cmp"><thead><tr><th>소관 법률</th><th>통합되는 인허가 (총 10개)</th></tr></thead>
+      <tbody>
+        <tr><th>대기환경보전법</th><td>① 대기배출시설 ② 비산먼지 ③ 휘발성유기화합물(VOC) ④ 비산배출시설</td></tr>
+        <tr><th>물환경보전법</th><td>⑤ 폐수배출시설 ⑥ 비점오염원</td></tr>
+        <tr><th>소음·진동관리법</th><td>⑦ 소음·진동 배출시설</td></tr>
+        <tr><th>악취방지법</th><td>⑧ 악취 배출시설</td></tr>
+        <tr><th>토양환경보전법</th><td>⑨ 특정토양오염관리대상시설</td></tr>
+        <tr><th>폐기물관리법</th><td>⑩ 폐기물 처리시설</td></tr>
+      </tbody></table></div>
+    <div class="notestrip" style="margin-top:10px"><b>참고:</b> 통합환경허가시스템(국립환경과학원)은 <b>7개 법률·10개 인허가</b> 통합으로 공식 안내합니다. 위 표는 인허가 10종을 대표 소관 법률별로 정리한 것으로, 세부 근거 법률은 통합환경허가시스템(ieps.nier.go.kr)에서 확인하세요.</div>
+  </div>
+
+  <div class="infobox">
+    <h4>🏭 통합관리 대상 업종 <span style="font-weight:600;font-size:12px;color:var(--mut)">— 시행령 별표1 · 단계적 시행</span></h4>
+    <p style="font-size:14px;color:var(--ink2);margin-bottom:12px;line-height:1.62">'17년 <b>19개 업종</b>으로 시작해 단계적으로 확대됐습니다. 업종은 <b>한국표준산업분류(KSIC) 코드</b>로 판정합니다.</p>
+    <div class="mobilehint">← 표를 좌우로 넘겨서 보세요 →</div>
+    <div class="tblwrap"><table class="cmp"><thead><tr><th>시행시기</th><th>대상 업종</th></tr></thead>
+      <tbody>
+        <tr><th>2017.1.</th><td>화력·기타 발전업 / 증기·냉온수·공기조절 공급업 / 폐기물 처리업(지정외·지정)</td></tr>
+        <tr><th>2018.1.</th><td>석유화학계 기초화학물질 / 합성고무·합성수지 등 플라스틱물질 / 1차 철강 / 1차 비철금속</td></tr>
+        <tr><th>2019.1.</th><td>석유 정제품 / 기타 기초무기화학·무기안료 / 석탄화학계·기타 기초유기화학·염료 / 기타 화학제품(도료·계면활성제·세제·화장품·접착제·화약 등) / 비료·질소화합물·농약</td></tr>
+        <tr><th>2020.1.</th><td>펄프·종이·판지 / 기타 종이·판지제품 / 전자부품(표시장치·인쇄회로기판·축전기 등)</td></tr>
+        <tr><th>2021.1.</th><td>도축·육류가공 / 알코올음료 / 섬유염색·가공 / 플라스틱제품 / 반도체 / 자동차부품</td></tr>
+        <tr><th>2023.7.</th><td>시멘트 제조업(소성시설 보유 사업장)</td></tr>
+      </tbody></table></div>
+    <div class="notestrip" style="margin-top:10px"><b>대상 여부 2단계 판정:</b> ① <b>업종</b>이 시행령 별표1에 해당하고, ② 규모요건(대기오염물질 <b>연 20톤 이상</b> 또는 폐수 <b>일 700㎥ 이상</b>)을 충족해야 통합허가 대상. 업종에 해당해도 규모요건 미달이면 개별법 인허가로 관리합니다. 현행 대상은 <b>통합환경허가시스템(ieps.nier.go.kr)</b>에서 확인.</div>
+  </div>
+
+  <div class="notestrip"><b>재검토 주기:</b> 허가조건·허가배출기준은 5년마다 재검토(조기허가 사업장 최대 8년). 통합허가를 받으면 환경오염시설법을 우선 적용하고, 규정 없는 사항만 개별법을 적용합니다.</div>
+</section>
+
+<!-- ============ 4. TOTAL ============ -->
+<section class="panel" id="total">
+  <div class="sechead">
+    <div class="kx">4</div>
+    <h2>총량관리 사업장</h2>
+    <div class="tag">대기관리권역법<br>기준시점 '26.7.</div>
+  </div>
+
+  <div class="summary">
+    <div class="lbl">핵심 요약</div>
+    <p>대기관리권역 내 다량배출 사업장(최근 2년 중 어느 한 해라도 <strong>NOx 4톤·SOx 4톤·먼지(TSP) 0.2톤</strong> 기준 <strong>중 하나만 초과해도 대상</strong> — 세 기준을 모두 넘을 필요 없음)에 <strong>5년 단위 배출허용총량</strong>을 할당하고, <strong>모든 배출구에 TMS</strong>를 부착해 총량으로 관리한다. 초과 시 <strong>총량초과과징금 + 차년도 할당량 감량(최대 2배)</strong>.</p>
+  </div>
+
+  <div class="factgrid">
+    <div class="fcard"><div class="ft">대상물질</div><div class="fv"><b>NOx · SOx · 먼지(TSP)</b> 3종</div></div>
+    <div class="fcard"><div class="ft">대상 사업장</div><div class="fv">1~3종 중 <b>NOx·SOx·먼지 기준 중 하나라도 초과</b>한 사업장<br>(각 물질 기준 개별 적용 — 하나만 넘어도 대상)</div></div>
+    <div class="fcard"><div class="ft">배출량 산정 우선순위</div><div class="fv">① TMS → ② 배출계수 → ③ 단위배출량 → ④ 자가측정</div></div>
+    <div class="fcard"><div class="ft">초과 시 감량</div><div class="fv">차년도 할당량 <b>초과량의 최대 2배</b> 감량</div></div>
+  </div>
+
+  <div class="infobox">
+    <h4>📌 주요 내용</h4>
+    <ul>
+      <li><strong>권역 체계</strong> — 대기관리권역법('20.4.3. 시행)에 따라 <strong>수도권·중부권·남부권·동남권 4개 권역</strong> 운영. 수도권 권역은 서울 전 지역, 인천(옹진군 제외, <strong>영흥면은 포함</strong>), 경기 <strong>28개 시</strong>.</li>
+      <li><strong>허가</strong> — 신설·증설은 사유 발생 시, 기존 사업장이 기준을 초과하게 되면 <strong>다음 연도 3월 31일까지</strong> 허가 신청.</li>
+      <li><strong>할당</strong> — 배출구별 최적방지시설(BACT) 수준으로 5년 단위·연도별 할당(최초 할당 초기 연도는 과거 배출량 수준, 중간 연도는 선형 삭감). 설치허가증에 연도별 총량 기입.</li>
+      <li><strong>배출량 산정·관리</strong> — 모든 배출구에 <strong>굴뚝자동측정기기(TMS) 부착 의무</strong>, 측정자료는 관제센터(한국환경공단)로 전송·관리. 산정 우선순위 ① TMS → ② 배출계수 → ③ 단위배출량 → ④ 자가측정.</li>
+      <li><strong>총량 준수 수단</strong> — 방지시설 개선, 배출허용총량 <strong>이전(거래)·이월</strong>.</li>
+      <li><strong>사업장 인센티브</strong> — 기본부과금 면제, 3종 사업장 배출허용기준 <strong>130% 완화</strong>.</li>
+      <li><strong>초과 시</strong> — ① 차년도 할당량 감량(초과량의 최대 2배) ② 총량초과과징금(초과 배출량 × kg당 부과금액의 5배 × 산정지수 × 지역·초과율·위반횟수 계수).</li>
+      <li><strong>벌칙</strong> — <span class="badge b-red">벌칙</span> 무허가 설치·폐쇄명령 위반 <b>7년 이하 징역·2억원 이하 벌금</b> / TMS 미부착·산정결과 미제출·조작 <b>3년·5천만원</b> / 기존 사업장 미신고 <b>1년·1천만원</b> <span class="badge b-orange">과태료</span> 변경신고 미이행 <b>60~100만원</b>.</li>
+    </ul>
+  </div>
+  <div class="notestrip"><b>소관:</b> 통합허가(통합관리) 사업장의 총량 허가·할당은 <b>환경부 소관</b>(수도권은 수도권대기환경청 대기총량과 수행), 그 외 사업장은 시·도 소관. ※ 총량관리제도 업무편람('21.7.) 및 수도권대기환경청 누리집('26.7. 확인) 기준 — 할당계수 등 세부기준 개정 여부는 국가법령정보센터·수도권대기환경청 누리집에서 확인.</div>
+</section>
+
+<!-- ============ 5. HAPs ============ -->
+<section class="panel" id="haps">
+  <div class="sechead">
+    <div class="kx">5</div>
+    <h2>HAPs 비산배출시설</h2>
+    <div class="tag">대기환경보전법 제38조의2<br>'25.12. 세부이행지침</div>
+  </div>
+
+  <div class="summary">
+    <div class="lbl">핵심 요약</div>
+    <p>유해대기오염물질(HAPs)의 <strong>61%는 굴뚝이 아닌 공정에서 비산배출</strong>된다('14년 조사). <strong>39개 업종</strong> 사업장은 환경청에 시설을 신고하고 시설관리기준을 지키며, 한국환경공단의 <strong>3년 주기 정기점검</strong>을 받아야 한다. 환경청은 <strong>신고 수리→보고서 검토→부적합 시 개선명령·행정처분</strong>을 담당한다.</p>
+  </div>
+
+  <div class="infobox">
+    <h4>🎯 HAPs 관리의 3가지 포인트 <span style="font-weight:600;font-size:12px;color:var(--mut)">— 어떤 업종에서 · 어떤 물질을 · 왜 다르게</span></h4>
+    <ul>
+      <li><strong>어떤 업종에서</strong> — 시행령 별표 9의2의 <strong>39개 업종</strong>: <b>Ⅰ</b> 정유·석유화학·저유소 등, <b>Ⅱ</b> 제철·제강, <b>Ⅲ</b> 플라스틱·금속가공·염색 등 다수, <b>Ⅳ</b> 조선. 공장등록증 업종코드로 판단.</li>
+      <li><strong>어떤 물질을</strong> — 공통 적용물질 <strong>35종(특정대기유해물질)</strong> + 업종별 적용물질. 저농도라도 장기 노출 시 건강 위해가 큰 물질이 중심.</li>
+      <li><strong>왜 다르게 관리하나</strong> — 이들 물질은 굴뚝(점오염원)이 아니라 <strong>공정·밸브·저장탱크·이송 과정에서 새어나오는 '비산배출'</strong>이 대부분이다. 굴뚝 농도규제(배출허용기준·TMS)로는 잡히지 않아, 배출구가 아니라 <strong>시설 자체를 밀폐·포집하고 누출을 점검(LDAR)하는 '시설관리기준' 방식</strong>으로 관리한다.</li>
+    </ul>
+  </div>
+
+  <div class="mobilehint">← 표를 좌우로 넘겨서 보세요 →</div>
+  <div class="tblwrap"><table class="cmp"><thead><tr><th>구분</th><th class="col-hot">HAPs 비산배출 관리</th><th>일반 대기오염물질(굴뚝) 관리</th></tr></thead>
+    <tbody>
+      <tr><th>배출 경로</th><td class="col-hot">공정·밸브·저장탱크·이송 등에서 새어나옴(비산배출)</td><td>굴뚝 등 배출구(점오염원)</td></tr>
+      <tr><th>관리 방식</th><td class="col-hot">시설관리기준 이행(밀폐·포집·부상지붕·저VOC 도료 등)</td><td>배출허용기준(농도) 준수</td></tr>
+      <tr><th>확인 방법</th><td class="col-hot">누출점검(LDAR)·OGI 감시·운영기록부</td><td>자가측정 / TMS(원격 감시)</td></tr>
+      <tr><th>점검 주체</th><td class="col-hot">한국환경공단 정기점검(3년 주기) + 환경청 수시점검</td><td>시·도지사·환경청 지도·점검</td></tr>
+    </tbody></table></div>
+
+  <div class="infobox">
+    <h4>📌 주요 내용 <span style="font-weight:600;font-size:12px;color:var(--mut)">('25.12. 세부이행지침 기준)</span></h4>
+    <ul>
+      <li><strong>대상</strong> — 시행령 별표 9의2의 <strong>39개 업종</strong>: Ⅰ업종(정유·석유화학·저유소 등), Ⅱ업종(제철·제강), Ⅲ업종(플라스틱·금속가공·염색 등 다수), Ⅳ업종(조선). <strong>공장등록증 업종코드로 판단</strong>.</li>
+      <li><strong>관리대상물질</strong> — 공통 적용물질 <strong>35종</strong>(특정대기유해물질) + 업종별 적용물질.</li>
+      <li><strong>역할 분담</strong> — 기후에너지환경부(제도 총괄) — <strong>환경청</strong>(신고·변경신고 수리, 최초·연간 점검보고서 접수·검토, 관리감독·수시점검) — <strong>한국환경공단</strong>(정기점검·무상 기술지원).</li>
+      <li><strong>신고</strong> — 가동개시 이전 설치·운영 신고(환경청 수리·신고증명서 발급). 전체 폐쇄 시 <strong>30일 이내</strong> 변경신고 + 증명서 반납('25.3.7. 시행규칙 개정).</li>
+      <li><strong>보고</strong> — 최초 점검보고서는 신고한 해 <strong>12월 31일까지</strong>(8.31. 이후 설치완료 신규는 다음 해 4.30.까지), 연간 점검보고서는 다음 해 <strong>4월 30일까지</strong>. 운영기록부는 <strong>3년 보존</strong>, 환경청 요청 시 10일 이내 제출.</li>
+      <li><strong>정기점검</strong> — 최초: 신고일부터 <strong>3년이 되는 날까지</strong>(통합허가 사업장은 <strong>최초 허가일</strong> 기산) / 차기: 직전 점검일부터 3년이 되는 해마다. 공단이 점검 후 <strong>60일 이내</strong> 결과 통보(환경청 공문) → 부적합 시 환경청이 개선·조치명령 → 사업장 개선 완료보고 → 환경청 확인.</li>
+      <li><strong>통합허가 사업장과의 관계</strong> — 통합허가를 받은 사업장은 비산배출시설 <strong>신고가 통합허가에 포함</strong>되며(별도 신고 불요), 시설관리기준 이행·정기점검 수검 의무는 동일하게 적용.</li>
+    </ul>
+  </div>
+
+  <h3 style="font-size:16px;color:var(--navy);font-weight:800;margin:22px 0 6px">주요 시설관리기준</h3>
+  <div class="factgrid">
+    <div class="fcard"><div class="ft">공정배출시설</div><div class="fv"><b>밀폐·포집</b></div></div>
+    <div class="fcard"><div class="ft">플레어스택</div><div class="fv">모니터링(점화불꽃·발열량·<b>OGI</b>)</div></div>
+    <div class="fcard"><div class="ft">저장시설</div><div class="fv"><b>부상지붕형</b> 등</div></div>
+    <div class="fcard"><div class="ft">육상출하·폐수처리시설</div><div class="fv">관리기준 이행</div></div>
+    <div class="fcard"><div class="ft">비산누출시설</div><div class="fv">누출점검(<b>LDAR</b>)</div></div>
+    <div class="fcard"><div class="ft">Ⅳ업종 도장시설</div><div class="fv"><b>저VOC 도료</b> 등</div></div>
+  </div>
+
+  <div class="legend" style="margin-top:16px">
+    <span class="badge b-red">벌칙(형사)</span>
+    <span class="badge b-orange">과태료</span>
+  </div>
+  <div class="infobox">
+    <h4>⚖ 벌칙</h4>
+    <ul>
+      <li><span class="badge b-red">벌칙</span> 조치명령 미이행 <b>5년 이하 징역·5천만원 이하 벌금</b>(제90조)</li>
+      <li><span class="badge b-red">벌칙</span> 미신고·정기점검 미수검 <b>300만원 이하 벌금</b>(제92조)</li>
+      <li><span class="badge b-orange">과태료</span> 변경신고 미이행 <b>200만원 이하</b>(제94조)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 6. AI ============ -->
+<section class="panel" id="ai">
+  <div class="sechead">
+    <div class="kx">6</div>
+    <h2>첨단감시장비 점검</h2>
+    <div class="tag">첨단감시장비(대기환경보전법 제3조의3)<br>수도권대기환경청</div>
+  </div>
+
+  <div class="summary">
+    <div class="lbl">핵심 요약</div>
+    <p>대기배출사업장은 <strong>전국 약 6만여 개, 수도권 약 3만여 개</strong>에 이르는 반면 현장 점검인력은 한정되어 있어 모든 사업장을 상시 점검하기 어렵다. 이에 <strong>첨단감시장비로 대기오염물질 농도를 실시간 측정</strong>하고, <strong>고농도 대기오염물질 배출이 의심되는 사업장을 우선 선정하여 점검</strong>함으로써 한정된 인력을 효율적으로 운용한다. 첨단감시장비의 운영 근거는 2026년 개정 대기환경보전법 <strong>제3조의3(첨단감시장비의 활용 등)</strong>에 마련되어 있다.</p>
+  </div>
+
+  <div class="hlrow">
+    <div class="hl-dark">
+      <div class="k">전국 유일 운영</div>
+      <div class="v">첨단감시장비를 활용한 대기배출사업장 점검 체계는<br>전국 환경청 중 <b>수도권대기환경청이 운영</b></div>
+    </div>
+    <div class="hl-light">
+      <div class="k">법적 근거 신설</div>
+      <div class="v">대기환경보전법 <b>제3조의3</b><br>(첨단감시장비의 활용 등) — 2026년 개정</div>
+    </div>
+  </div>
+
+  <div class="infobox">
+    <h4>도입 배경</h4>
+    <ul>
+      <li><strong>점검 대상 대비 인력 부족</strong> — 전국 약 6만여 개, 수도권 약 3만여 개에 이르는 대기배출사업장에 비해 현장 점검인력은 한정되어 있어 모든 사업장을 상시 점검하기 어렵다.</li>
+      <li><strong>선택과 집중 점검</strong> — 실시간 측정을 통해 고농도 배출이 의심되는 지역·사업장을 먼저 선별한 뒤 인력을 투입함으로써, 배출 개연성이 높은 사업장을 우선 점검한다.</li>
+      <li><strong>비산·순간배출 대응</strong> — 굴뚝 자동측정(TMS) 외 지점에서 발생하는 휘발성유기화합물(VOCs)·악취 등 비정상 배출을 이동측정·무인기 원격측정으로 실시간 확인한다.</li>
+    </ul>
+  </div>
+
+  <div class="infobox">
+    <h4>법적 근거 — 대기환경보전법 제3조의3(첨단감시장비의 활용 등) 신설</h4>
+    <ul>
+      <li><strong>①</strong> 기후에너지환경부장관 및 시·도지사는 사업장·생활주변 대기오염물질 배출실태 파악을 위해 <strong>대기이동측정차량·대기측정무인기 등</strong> 오염물질 농도를 <strong>원격 또는 이동식으로 측정</strong>할 수 있는 감시장비(<strong>"첨단감시장비"</strong>)를 운영하고 관측정보를 수집·활용할 수 있다.</li>
+      <li><strong>②</strong> 기후에너지환경부장관은 첨단감시장비 관측정보를 전산처리할 수 있는 <strong>전산망을 구축·운영</strong>할 수 있다.</li>
+      <li><strong>③</strong> 첨단감시장비 운영·정보 수집·전산망 구축·운영에 필요한 사항은 <strong>대통령령</strong>으로 정한다.</li>
+      <li><strong>개정 취지</strong> — 종전에는 첨단감시장비 운영 및 관측정보 전산망 구축·운영의 <strong>법적 근거가 없던 상황</strong>으로, 근거를 신설해 첨단감시체계의 안정적 운영을 뒷받침한다.</li>
+    </ul>
+  </div>
+  <div class="notestrip"><b>참고:</b> 대기환경보전법 일부개정법률안(대안, 의안번호 2218854) — 기후에너지환경노동위원회 의결('26.4.). 제3조의3 개정규정은 <b>공포 후 6개월이 경과한 날부터 시행</b>. 시행·개정 여부는 국가법령정보센터(law.go.kr)에서 확인.</div>
+
+  <div class="notestrip"><b>집중 시기:</b> 미세먼지 계절관리제(12~3월), 오존취약시기(5~8월).</div>
+
+  <h3 style="font-size:16px;color:var(--navy);font-weight:800;margin:22px 0 10px">4단계 점검 절차</h3>
+  <div class="flow">
+    <div class="fstep"><div class="fn">1</div><h5>측정 대상지역 선정</h5><p>도시대기측정망 관측자료를 분석하여 우선 측정지역 선정</p><span class="arw">→</span></div>
+    <div class="fstep"><div class="fn">2</div><h5>실시간 측정</h5><p>대기이동측정차량으로 VOCs·PM2.5 등 실시간 측정</p><span class="arw">→</span></div>
+    <div class="fstep"><div class="fn">3</div><h5>통합분석·의심사업장 선별</h5><p>측정자료·대기배출원관리시스템(SEMS)·기상정보를 통합분석(국립환경과학원 IPATS)하여 배출 의심사업장 선별</p><span class="arw">→</span></div>
+    <div class="fstep"><div class="fn">4</div><h5>현장점검</h5><p>선별된 고농도 배출 의심사업장을 대상으로 점검원 현장점검 실시</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="fwrap">
+    <h4>근거자료 (기준시점 명기)</h4>
+    <ol>
+      <li>비산배출 저감을 위한 시설관리기준 세부이행지침('25.12., 기후에너지환경부)</li>
+      <li>사업장 대기오염물질 총량관리제도 업무편람 개정본('21.7., 환경부) ※ 권역·기준은 수도권대기환경청 누리집으로 재확인('26.7.)</li>
+      <li>통합관리사업장 초급 실무자를 위한 가이드북('24.2., 한강유역환경청)</li>
+      <li>대기배출시설 사업장 점검 담당자 교육자료 및 대기환경보전법 위반유형별 처분·적발사례 자료(수도권대기환경청)</li>
+      <li>2026년 감시장비 활용 대기배출사업장 점검계획(안)(수도권대기환경청)</li>
+      <li>대기환경보전법 일부개정법률안(대안, 의안번호 2218854) — 제3조의3(첨단감시장비의 활용 등) 신설, 기후에너지환경노동위원회('26.4.)</li>
+      <li>기후에너지환경부 수도권대기환경청 누리집(mcee.go.kr/mamo) 및 공식 블로그(blog.naver.com/blueskymamo) — 위반사례 사진('26.7. 확인)</li>
+    </ol>
+    <div class="disc">기준시점 <b>2026년 7월</b> · 부처 명칭 <b>기후에너지환경부</b>(소속기관: 수도권대기환경청·유역환경청·지방환경청) · 본 매뉴얼은 교육·보고용 요약자료입니다. <b>법령 개정·시행 여부 및 처분기준은 국가법령정보센터(law.go.kr)에서 확인</b>하시기 바랍니다.</div>
+    <div class="made">만든이 · <b>신현준 연구사</b> · <a href="mailto:hjuni@korea.kr">hjuni@korea.kr</a></div>
+  </div>
+</footer>
+
+<button class="printbtn" onclick="window.print()">🖨 보고서 인쇄 / PDF</button>
+
+<script>
+(function(){
+  function init(){
+    var tabbar=document.getElementById('tabbar');
+    var panels=document.querySelectorAll('.panel');
+    var tabs=tabbar?tabbar.querySelectorAll('button'):[];
+    function show(id){
+      var found=false;
+      panels.forEach(function(p){var on=p.id===id;p.classList.toggle('active',on);if(on)found=true;});
+      tabs.forEach(function(b){b.classList.toggle('active',b.getAttribute('data-t')===id);});
+      if(found)window.scrollTo({top:0,behavior:'smooth'});
+    }
+    if(tabbar){
+      tabbar.addEventListener('click',function(e){
+        var btn=e.target.closest('button');
+        if(btn&&btn.getAttribute('data-t'))show(btn.getAttribute('data-t'));
+      });
+    }
+    document.querySelectorAll('.pcard').forEach(function(c){
+      c.addEventListener('click',function(){show(c.getAttribute('data-go'));});
+    });
+    var chks=document.querySelectorAll('#checklist .chk');
+    var prog=document.getElementById('prog');
+    var pct=document.getElementById('pct');
+    function refresh(){
+      var done=0;chks.forEach(function(c){if(c.classList.contains('done'))done++;});
+      if(prog)prog.style.width=(chks.length?done/chks.length*100:0)+'%';
+      if(pct)pct.textContent=done+' / '+chks.length+' 완료';
+    }
+    chks.forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('done');refresh();});});
+    var rst=document.getElementById('chkreset');
+    if(rst)rst.addEventListener('click',function(){chks.forEach(function(c){c.classList.remove('done');});refresh();});
+    refresh();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script>
+</body>
+</html>
